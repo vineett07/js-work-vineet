@@ -1,6 +1,6 @@
 # JavaScript Coursework Project - Vineet
 
-**Nmae:** Vineet  
+**Name:** Vineet  
 GLA University 
 
 ## Concepts Covered
