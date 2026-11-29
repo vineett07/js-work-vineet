@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vineet's JavaScript-WebDevelopment Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 id="title">JavaScript Basics - Vineet - (WEB DEVELOPMENT)</h1>
+
+  <!-- Personal Profile Card -->
+  <div class="card profile-card">
+    <h3>Student Profile</h3>
+    <p id="studentInfo"></p>
+    <button onclick="updateCity()">Change City to Agra</button>
+    <button onclick="increaseAge()">Birthday (+1 Age)</button>
+  </div>
+
+  <!-- 1. If-Else Grade Checker -->
+  <div class="card">
+    <h3>1. Grade Checker (If - Else)</h3>
+    <input type="number" id="marksInput" placeholder="Enter marks (0-100)">
+    <button onclick="checkGrade()">Check Grade</button>
+    <p id="gradeResult"></p>
+  </div>
+
+  <!-- 2. Switch Calculator -->
+  <div class="card">
+    <h3>2. Simple Calculator (Switch Case)</h3>
+    <input type="number" id="num1Input" placeholder="Number 1" style="width: 90px;">
+    <input type="text" id="opInput" placeholder="+ - * /" style="width: 60px;">
+    <input type="number" id="num2Input" placeholder="Number 2" style="width: 90px;">
+    <button onclick="calculator()">Calculate</button>
+    <p id="calcResult"></p>
+  </div>
+
+
+  <div class="card">
+    <h3>3. Loops & Array Reduce</h3>
+    <p>Array: [1, 2, 3, 4, 5]</p>
+    <button onclick="runArray()">Run Loop & Reduce</button>
+    <p id="arrayResult"></p>
+  </div>
+
+  <div class="card">
+    <h3>4. Objects, Constructor & Class</h3>
+    <button onclick="showObjects()">Show Student Objects</button>
+    <p id="objectResult"></p>
+  </div>
+
+
+  <div class="card">
+    <h3>5. DOM Manipulation(Task List)</h3>
+    <button onclick="changeColor()">Highlight Title</button>
+    <br><br>
+    <input type="text" id="topicInput" placeholder="Type a topic...">
+    <button onclick="addTask()">Add Topic to List</button>
+    <ul id="taskList">
+      <li class="item">Learn JavaScript</li>
+      <li class="item">Study Physics</li>
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
