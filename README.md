@@ -1,8 +1,7 @@
 # JavaScript Coursework Project - Vineet
 
-**Student:** Vineet  
-**Age:** 18  
-**City:** Mathura / Agra  
+**Nmae:** Vineet  
+GLA University 
 
 ## Concepts Covered
 1. **Variables & Scope:** `var`, `let`, `const`, and block scope.
